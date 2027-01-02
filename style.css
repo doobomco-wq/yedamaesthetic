@@ -891,3 +891,25 @@ h1,h2,h3,h4,p{margin:0}
 .mus-figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin:18px 0 22px}
 .mus-figs .mus-fig{margin:0}
 .mus-figs .mus-fig img{width:100%;height:auto;background:#fff}
+
+/* 01-02c: 우리몸근육 첫 화면 4개 그림 */
+.mus-parts{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:36px}
+.mus-part{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line,#e3e8f2);border-radius:20px;overflow:hidden;text-decoration:none;color:inherit;transition:transform .2s,box-shadow .2s,border-color .2s}
+.mus-part:hover{transform:translateY(-4px);box-shadow:0 14px 34px rgba(30,60,150,.12);border-color:var(--blue)}
+.mus-part-img{display:block;aspect-ratio:4/5;background:#fff;padding:14px}
+.mus-part-img img{width:100%;height:100%;object-fit:contain;display:block}
+.mus-part b{display:block;font-size:20px;font-weight:700;color:var(--blue);padding:16px 20px 4px}
+.mus-part b em{font-style:normal;font-size:14px;font-weight:500;color:var(--ink-3);margin-left:6px}
+.mus-part small{display:block;padding:0 20px;color:var(--ink-3);font-size:14px;font-weight:300}
+.mus-part i{display:block;font-style:normal;padding:14px 20px 18px;font-size:14px;font-weight:600;color:var(--blue)}
+.mus-credit{margin-top:14px;color:var(--ink-3)}
+@media (max-width:900px){.mus-parts{grid-template-columns:repeat(2,1fr);gap:12px}.mus-part b{font-size:17px;padding:12px 14px 2px}.mus-part small{padding:0 14px;font-size:13px}.mus-part i{padding:10px 14px 14px}}
+
+/* 01-02d: 첫 화면 한 줄 + 4개 그림 바로 아래 */
+.mus-one{margin-top:12px}
+.mus-parts{margin-top:28px}
+.mus-part-img{aspect-ratio:1/1}
+
+.mus-part-img{position:relative;aspect-ratio:1/1;padding:0}
+.mus-part-img img{position:absolute;top:14px;left:14px;width:calc(100% - 28px);height:calc(100% - 28px);object-fit:contain}
+.mus-hubtop .head{margin-bottom:0}
