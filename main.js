@@ -102,7 +102,7 @@
 
   // 우리몸근육 메뉴: 누르면 열고 닫기
   document.addEventListener('click', function(e){
-    var m = e.target.closest('[data-mega]');
+    var m = null; // 01-02: 펼침 메뉴 끔, 누르면 우리몸근육 화면으로 바로 이동
     var dds = document.querySelectorAll('.gnb-mega');
     if(m){
       if(window.matchMedia('(hover: none)').matches || !m.parentNode.classList.contains('open')){
