@@ -99,4 +99,20 @@
   // 서브탭 현재 항목을 화면 안으로
   var on = document.querySelector('.subnav a.on');
   if(on && on.scrollIntoView) on.scrollIntoView({block:'nearest', inline:'center'});
+
+  // 우리몸근육 메뉴: 누르면 열고 닫기
+  document.addEventListener('click', function(e){
+    var m = e.target.closest('[data-mega]');
+    var dds = document.querySelectorAll('.gnb-mega');
+    if(m){
+      if(window.matchMedia('(hover: none)').matches || !m.parentNode.classList.contains('open')){
+        e.preventDefault();
+        var dd = m.parentNode, was = dd.classList.contains('open');
+        dds.forEach(function(x){ x.classList.remove('open'); });
+        if(!was){ dd.classList.add('open'); m.setAttribute('aria-expanded','true'); } else { m.setAttribute('aria-expanded','false'); }
+      }
+      return;
+    }
+    if(!e.target.closest('.gnb-mega .gnb-panel')) dds.forEach(function(x){ x.classList.remove('open'); });
+  });
 })();

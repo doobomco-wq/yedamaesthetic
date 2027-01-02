@@ -58,10 +58,14 @@
 - [내돈내산리뷰](https://yedamaesthetic.com/review/)
 - [YEDAM 예담아카데미](https://yedamaesthetic.com/academy/)
 - [우리몸근육](https://yedamaesthetic.com/muscle/)
+- [얼굴이 한쪽으로 틀어졌을 때](https://yedamaesthetic.com/muscle/face-rotation/): 얼굴이 오른쪽(한쪽)으로 돌고 광대·눈 높이가 다를 때
+- [턱선이 한쪽만 각질 때](https://yedamaesthetic.com/muscle/jaw-asym/): 한쪽 사각턱이 더 크고 턱선 높이가 다를 때
+- [입꼬리 높이가 다를 때](https://yedamaesthetic.com/muscle/mouth-asym/): 웃을 때 한쪽만 올라가고 입이 비뚤어 보일 때
+- [눈 높이 · 눈 크기가 다를 때](https://yedamaesthetic.com/muscle/eye-asym/): 한쪽 눈이 작아 보이고 눈썹 높이가 다를 때
+- [한쪽 볼 · 팔자주름만 깊을 때](https://yedamaesthetic.com/muscle/cheek-asym/): 한쪽 볼이 꺼지거나 한쪽 팔자주름이 더 깊을 때
 - [거북목일 때](https://yedamaesthetic.com/muscle/turtle-neck/): 고개가 앞으로 나오고 뒷목이 뻐근할 때
 - [일자목일 때](https://yedamaesthetic.com/muscle/straight-neck/): 목의 C자 곡선이 펴져 뒷목이 늘 긴장할 때
 - [이중턱일 때](https://yedamaesthetic.com/muscle/double-chin/): 살, 설골 위치, 붓기 중 무엇 때문인지 볼 때
-- [얼굴이 한쪽으로 틀어졌을 때](https://yedamaesthetic.com/muscle/face-rotation/): 얼굴이 오른쪽(한쪽)으로 돌고 광대·눈 높이가 다를 때
 - [어깨가 올라왔을 때](https://yedamaesthetic.com/muscle/shoulder-up/): 승모근이 솟고 한쪽 어깨가 올라갔을 때
 - [골반이 한쪽으로 올라갔을 때](https://yedamaesthetic.com/muscle/pelvis-tilt/): 한쪽 골반이 높고 다리 길이가 달라 보일 때
 - [발 아치가 무너졌을 때](https://yedamaesthetic.com/muscle/foot-arch/): 발바닥이 내려앉고 무릎·골반까지 틀어질 때

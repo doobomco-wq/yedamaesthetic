@@ -858,3 +858,36 @@ h1,h2,h3,h4,p{margin:0}
 
 /* 실제 근육 그림 */
 .pm-fig img{aspect-ratio:4/5}
+
+/* 01-02: 우리몸근육 전체 근육 메뉴 */
+.gnb-dd.gnb-mega{position:static}
+.gnb-mega>.gnb-panel{left:50%;transform:translateX(-50%);top:100%;padding-top:10px;width:min(1040px,96vw)}
+.gnb-mega.open>.gnb-panel{visibility:visible;opacity:1;transition-delay:0s}
+.mm-in{background:#fff;border-radius:22px;box-shadow:0 18px 50px rgba(20,40,90,.18);padding:22px 26px 16px;display:grid;grid-template-columns:1.35fr 1fr 1fr 1.1fr;gap:0 26px;max-height:calc(100vh - 110px);overflow:auto}
+.gnb .mm-in a{display:block;border-radius:8px;background:none;white-space:normal;color:var(--ink);text-align:left}
+.gnb .mm-in .mm-h{font-size:16px;font-weight:700;color:var(--blue);padding:4px 6px 8px;margin-bottom:6px;border-bottom:2px solid var(--blue)}
+.gnb .mm-in .mm-h span{font-size:12px;font-weight:600;background:var(--sky-soft);padding:1px 8px;border-radius:999px;margin-left:4px}
+.mm-links{display:grid;gap:0}
+.mm-col:first-child .mm-links{grid-template-columns:1fr 1fr;column-gap:10px}
+.gnb .mm-links a{font-size:13.5px;font-weight:400;padding:5px 6px;line-height:1.35}
+.gnb .mm-links a:hover{background:var(--sky-soft);color:var(--blue)}
+.gnb .mm-in .mm-all{grid-column:1/-1;margin-top:12px;padding:12px 6px 2px;border-top:1px solid var(--line,#e6e9f0);font-size:14px;font-weight:600;color:var(--blue)}
+.drawer nav .dr-mus{padding:6px 0 14px;border-bottom:1px solid var(--line)}
+.drawer nav .dr-mus summary{cursor:pointer;padding:11px 0;font-size:16px;font-weight:700;color:var(--blue);list-style:none}
+.drawer nav .dr-mus summary::after{content:" ＋";font-weight:400}
+.drawer nav .dr-mus details[open] summary::after{content:" －"}
+.drawer nav .dr-mus details>div{display:grid;grid-template-columns:1fr 1fr;gap:0 14px;padding-bottom:8px}
+.drawer nav .dr-mus a{display:block;padding:8px 0;border:0;font-family:inherit;font-size:15px;color:var(--ink)}
+.pm-chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 26px}
+.pm-chips a{padding:8px 14px;border-radius:999px;background:var(--sky-soft);color:var(--blue);font-size:14px;font-weight:600}
+.pm-chips a:hover{background:var(--blue);color:#fff}
+.pm-card{scroll-margin-top:110px}
+.pm-card:target{border:2px solid var(--blue);box-shadow:0 0 0 6px rgba(40,80,220,.12)}
+
+/* 01-02: 얼굴 비대칭 묶음 */
+.mus-sub{font-size:20px;font-weight:700;color:var(--blue);margin:8px 0 6px}
+.mus-subl{color:var(--ink-3);font-size:15px;margin:0 0 16px}
+.mus-cards+.mus-sub{margin-top:40px}
+.mus-figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin:18px 0 22px}
+.mus-figs .mus-fig{margin:0}
+.mus-figs .mus-fig img{width:100%;height:auto;background:#fff}
